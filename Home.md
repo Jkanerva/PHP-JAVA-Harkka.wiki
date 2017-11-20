@@ -2,4 +2,4 @@ PHP ja Java kurssin harkkatyö
 
 
 
-* [Linkki suunnitelmaan](1. Suunnitelma)
+* [Linkki Suunnitelma](1. Suunnitelma)
