@@ -1,1 +1,1 @@
-Welcome to the PHP-JAVA-Harkka wiki!
+PHP ja Java kurssin harkkatyö
